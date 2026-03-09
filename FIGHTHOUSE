@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>$FHOUSE | Fight House</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0b0b0b;
+color:white;
+text-align:center;
+}
+
+header{
+background:linear-gradient(90deg,#8B0000,#b30000);
+padding:80px 20px;
+}
+
+header h1{
+font-size:70px;
+margin:0;
+}
+
+header p{
+font-size:22px;
+opacity:0.9;
+}
+
+.hero{
+padding:60px 20px;
+}
+
+button{
+background:#ff1a1a;
+border:none;
+padding:15px 35px;
+color:white;
+font-size:18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+section{
+padding:70px 20px;
+}
+
+h2{
+font-size:40px;
+margin-bottom:30px;
+}
+
+.tokenomics{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.card{
+background:#151515;
+padding:25px;
+border-radius:10px;
+width:200px;
+box-shadow:0 0 10px rgba(255,0,0,0.3);
+}
+
+.card h3{
+font-size:28px;
+margin:0;
+color:#ff2e2e;
+}
+
+.roadmap p{
+font-size:18px;
+margin:10px;
+}
+
+footer{
+background:#111;
+padding:30px;
+font-size:14px;
+}
+
+a{
+color:#ff2e2e;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>$FHOUSE</h1>
+<p>Where the Octagon Meets the White House</p>
+
+</header>
+
+<div class="hero">
+
+<h2>Enter the Fight House</h2>
+
+<p>
+The community-driven meme token inspired by the fighting spirit of crypto.
+Strength. Power. Community.
+</p>
+
+<button>Join The Fight</button>
+
+</div>
+
+<section>
+
+<h2>Tokenomics</h2>
+
+<div class="tokenomics">
+
+<div class="card">
+<h3>40%</h3>
+<p>Liquidity</p>
+</div>
+
+<div class="card">
+<h3>30%</h3>
+<p>Community</p>
+</div>
+
+<div class="card">
+<h3>15%</h3>
+<p>Marketing</p>
+</div>
+
+<div class="card">
+<h3>10%</h3>
+<p>Development</p>
+</div>
+
+<div class="card">
+<h3>5%</h3>
+<p>Team</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="roadmap">
+
+<h2>Roadmap</h2>
+
+<p>🥊 Phase 1 — Launch Fight House</p>
+<p>🚀 Phase 2 — Community Growth</p>
+<p>🔥 Phase 3 — Marketing Expansion</p>
+<p>🏆 Phase 4 — Global Fight House</p>
+
+</section>
+
+<section>
+
+<h2>Join The Community</h2>
+
+<p>
+Follow us on 
+<a href="#">X</a>
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Fight House Token | $FHOUSE</p>
+
+</footer>
+
+</body>
+</html>
